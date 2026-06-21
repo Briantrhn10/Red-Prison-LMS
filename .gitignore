@@ -1,0 +1,38 @@
+# Ignore IDE and editor folders
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Ignore node_modules
+node_modules/
+
+# Ignore Python specific
+__pycache__/
+*.pyc
+
+# Ignore heavy zip files
+*.zip
+*.rar
+*.tar.gz
+
+# Upload directory (ignore contents but keep folder)
+# We want to ignore files inside uploads/ but we might want to keep the structure.
+uploads/materi/*
+uploads/tugas/*
+!uploads/materi/.gitkeep
+!uploads/tugas/.gitkeep
+
+# Ignore DB backups or test scripts that aren't part of core
+test_get_notif.php
+setup_test_notif.php
+rename_db.php
+rename_app.php
+
+# Ignore Godot/AI temp files if any
+*.tmp
+*.log
+.gemini/

@@ -1,0 +1,47 @@
+
+/* --- Collapsed Sidebar Styles --- */
+body.sidebar-collapsed .sidebar {
+    width: 80px;
+}
+
+body.sidebar-collapsed .main-content {
+    margin-left: 80px;
+}
+
+body.sidebar-collapsed .sidebar-header h2 {
+    font-size: 0;
+    justify-content: center;
+    width: 100%;
+}
+
+body.sidebar-collapsed .sidebar-header h2 .logo-icon {
+    font-size: 1.2rem;
+}
+
+body.sidebar-collapsed .menu-section {
+    display: none;
+}
+
+body.sidebar-collapsed .menu-item {
+    justify-content: center;
+    padding: 15px 0;
+}
+
+body.sidebar-collapsed .menu-item i {
+    margin-right: 0;
+    font-size: 1.4rem;
+}
+
+body.sidebar-collapsed .menu-item .menu-text {
+    display: none;
+}
+
+body.sidebar-collapsed .sidebar-footer {
+    padding: 20px 0;
+    justify-content: center;
+}
+
+body.sidebar-collapsed .sidebar-footer .user-info,
+body.sidebar-collapsed .sidebar-footer a {
+    display: none;
+}

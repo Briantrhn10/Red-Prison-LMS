@@ -31,6 +31,24 @@ test_get_notif.php
 setup_test_notif.php
 rename_db.php
 rename_app.php
+schema_*.php
+test_users.php
+check_db.php
+fix_pdf.php
+read_pdf.php
+generate_*_pdf.php
+
+# Ignore private or testing images
+assets/img/wajah_*
+uploads/profil/*
+uploads/wajah/*
+!uploads/profil/.gitkeep
+!uploads/wajah/.gitkeep
+
+# Ignore UI mockups and prompts
+dark mode/
+light mode/
+google_stitch_redesign.md
 
 # Ignore Godot/AI temp files if any
 *.tmp
